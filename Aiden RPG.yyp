@@ -24,6 +24,7 @@
   },
   "name":"Aiden RPG",
   "resources":[
+    {"id":{"name":"obj_background","path":"objects/obj_background/obj_background.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"ReadMe","path":"notes/ReadMe/ReadMe.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
