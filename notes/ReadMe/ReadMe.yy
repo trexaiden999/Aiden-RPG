@@ -4,8 +4,8 @@
   "name":"ReadMe",
   "openedOnFirstLoad":true,
   "parent":{
-    "name":"RPG Starter Pack",
-    "path":"RPG Starter Pack.yyp",
+    "name":"Aiden RPG",
+    "path":"Aiden RPG.yyp",
   },
   "resourceType":"GMNotes",
   "resourceVersion":"2.0",
